@@ -20,7 +20,9 @@
 #define PISERVER_POSTINSTALLSCRIPT PISERVER_DATADIR "/scripts/postinstall.sh"
 #define PISERVER_CONVERTSCRIPT PISERVER_DATADIR "/scripts/convert_folder.sh"
 
-#define OUI_FILTER         "^(b8:27:eb|dc:a6:32|e4:5f:01|d8:3a:dd):"
+//#define OUI_FILTER         "^(b8:27:eb|dc:a6:32|e4:5f:01|d8:3a:dd|88:a2:9e|2c:cf:67|28:cd:c1|3a:35:41):"
+#include "ouifilter.h"
+#define OUI_FILTER getDynamicOuiFilter()
 #define DHCPANALYZER_FILTER_STRING "PXEClient"
 
 #define PISERVER_LDAP_URL  "ldapi:///"
